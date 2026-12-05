@@ -170,3 +170,4 @@ Casetext (CoCounsel);https://casetext.com;Legal;AI helps analyze contracts and s
 Ailira;https://www.ailira.com;Legal;Summarize legal docs and flag risks using AI.;;
 Loio;https://loio.com;Legal;Clause libraries and drafting support with AI.;;
 Juro;https://juro.com;Legal;AI assistance for compliance checks and contracts.;;
+ViralForge;https://github.com/fendouai/ViralForge;Video Gen Tools;Analyze local video structure and export editable projects via CLI/MCP.;"OSS; external model services billed separately";yes
