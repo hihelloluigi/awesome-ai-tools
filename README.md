@@ -162,6 +162,7 @@ A curated list of *actually* useful AI tools — research, code, design, data, c
 - [MeetGeek](https://meetgeek.ai) — AI meeting notes with highlights, tasks, and follow-ups.
 - [Notta](https://www.notta.ai) — Automated note-taking with speaker labels and key points.
 - [Otter.ai](https://otter.ai) — Real-time transcripts and automated summaries for calls.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support..
 - [Scribbl](https://www.scribbl.ai) — Record, transcribe, and summarize conversations using AI.
 - [Supernormal](https://www.supernormal.com) — Real-time transcripts and automated summaries for calls.
 - [tl;dv](https://tldv.io) — AI meeting notes with highlights, tasks, and follow-ups.
