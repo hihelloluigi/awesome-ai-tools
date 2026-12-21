@@ -81,6 +81,7 @@ Narakeet;https://www.narakeet.com;Voice;Create voices and dubbing tracks powered
 Langchain;https://www.langchain.com;Agents;Configurable AI agents to automate complex workflows.;;
 AutoGen;https://microsoft.github.io/autogen;Agents;Configurable AI agents to automate complex workflows.;;
 CrewAI;https://www.crewai.com;Agents;Autonomous agents for research, tasks, and integrations.;;
+Lynote AI Study Agent;https://github.com/lynote-ai/ai-study-agent;Agents;Source-grounded tutor skill with table-driven action permissions.;"MIT source; external model calls extra";yes
 MetaGPT;https://github.com/geekan/MetaGPT;Agents;Multi-step AI agents with tools and memory.;;
 Superagent;https://superagent.sh;Agents;Orchestrate tool-using AI agents for tasks.;;
 GPT Engineer;https://github.com/AntonOsika/gpt-engineer;Agents;Plan-and-act AI agents with feedback loops.;;
